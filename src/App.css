@@ -5,11 +5,32 @@ body {
 }
 
 
+:root {
+  --main_bg: #003135;
+  /* --main_bg: #027c71; */
+  /* --main_bg: #333a56; */
+  --second_c: #003135;
+  /* --second_c: #52658f; */
+  --title_c: #37c116;
+  /* --title_c: #ff3100; */
+  /* --title_c: #ff3100; */
+  --title_c2: #37c116;
+  --bright_bg: #37c116;
+  --light_bg: #d9ffd0;
+  /* --light_bg: #e8e8e8; */
+  --white: #fff;
+  --black: #000;
+  --bg_color: #FAF2EA;
+  --bg_color1: #37c116;
+  /* --ve-gold: #fff; */
+  /* --ve-gold: #fbbf24; */
+  --ve-trans: all 0.3s ease;
+}
 
 
 /* button_styles_start */
 .btn-53 {
-  border: 1px solid #4f6339;
+  border: 1px solid var(--main_bg);
   /* border: 1px solid #000; */
   border-radius: 999px;
   font-weight: 600;
@@ -17,7 +38,7 @@ body {
   padding: 6px 15px;
   /* padding: 14px 36px; */
   position: relative;
-  background: #4f6339;
+  background: var(--main_bg);
   /* background: #37c116; */
   /* background: #000; */
   color: #fff;
@@ -121,10 +142,10 @@ body {
   /* border-radius:24px; */
   overflow: hidden;
 
-  background: linear-gradient(135deg, #4f6339, #493932);
+  background: linear-gradient(135deg, var(--main_bg), #493932);
   /* dark glass background */
   /* background: rgb(11 33 94); */
-  /* background: #4f6339; */
+  /* background: var(--main_bg); */
   /* background: rgba(11, 15, 26, 0.85); */
   /* backdrop-filter: blur(12px); */
 
@@ -318,7 +339,7 @@ body {
   position: fixed;
   width: 6px;
   height: 6px;
-  background: #4f6339;
+  background: var(--main_bg);
   border-radius: 50%;
   pointer-events: none;
   z-index: 9999999;
@@ -330,7 +351,7 @@ body {
   position: fixed;
   width: 30px;
   height: 30px;
-  border: 1.5px solid #4f6339;
+  border: 1.5px solid var(--main_bg);
   border-radius: 50%;
   pointer-events: none;
   z-index: 9999998;

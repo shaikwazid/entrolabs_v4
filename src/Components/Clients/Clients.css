@@ -52,10 +52,15 @@
    border-radius: 12px;
    background: linear-gradient(#ffffff73, rgba(255, 255, 255, 0.468), rgb(241 159 10 / 18%));
    background: linear-gradient(to bottom,
+         #e7e1f8 0%,
+         #f0edfd 40%,
+         #ffffff 70%,
+         #ffffff 100%);
+   /* background: linear-gradient(to bottom,
          #fcebd6 0%,
          #fdf9ed 40%,
          #ffffff 70%,
-         #ffffff 100%);
+         #ffffff 100%); */
    /* background: linear-gradient(to bottom,
          rgba(143, 166, 58, 0.9) 0%,
          rgba(172, 194, 79, 0.6) 40%,

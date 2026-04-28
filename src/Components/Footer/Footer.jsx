@@ -1,7 +1,8 @@
 import React from "react";
 import "./Footer.css";
 import { NavLink } from "react-router-dom";
-import logo1 from "../../assets/logo-black.png";
+// import logo1 from "../../assets/logo-black.png";
+import logo1 from "../../assets/logo-white.png";
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 
 const Footer = () => {
@@ -15,7 +16,7 @@ const Footer = () => {
           <div className="col-12 col-sm-6 col-lg-4 mb-50">
             <div className="ve-footer-brand">
               <NavLink className="navbar-brand" to="/">
-                <img src={logo1} alt="logo" style={{ width: '200px' }} />
+                <img src={logo1} alt="logo" style={{ width: '170px' }} />
               </NavLink>
 
               <p>
